@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Oh My Bread Lefaguyes - Boulangerie artisanale à Saint-André, La Réunion. Pains frais, viennoiseries et spécialités locales.">
+    <title>Oh My Bread Lefaguyes - Boulangerie Artisanale</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🥖</span>
+                <span class="logo-text">Oh My Bread</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#specialites">Spécialités</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Oh My Bread</h1>
+                <p>Boulangerie Artisanale à Saint-André</p>
+                <p class="hero-subtitle">Lefaguyes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlights Bar -->
+    <section class="highlights">
+        <div class="highlights-container">
+            <div class="highlight-item">
+                <span class="highlight-icon">🌾</span>
+                <span class="highlight-text">Pains Artisanaux</span>
+            </div>
+            <div class="highlight-item">
+                <span class="highlight-icon">🥐</span>
+                <span class="highlight-text">Viennoiseries Fraîches</span>
+            </div>
+            <div class="highlight-item">
+                <span class="highlight-icon">🇷🇪</span>
+                <span class="highlight-text">Spécialités Réunionnaises</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products & Specialties -->
+    <section id="specialites" class="specialties">
+        <div class="container">
+            <h2>Nos Spécialités</h2>
+            <div class="specialties-grid">
+                <div class="specialty-card">
+                    <span class="specialty-icon">🍞</span>
+                    <h3>Pains Traditionnels</h3>
+                    <p>Baguettes croustillantes et pains complets élaborés selon nos recettes artisanales</p>
+                </div>
+                <div class="specialty-card">
+                    <span class="specialty-icon">🥐</span>
+                    <h3>Viennoiseries</h3>
+                    <p>Pains au chocolat, croissants, chaussons aux pommes fraîchement préparés</p>
+                </div>
+                <div class="specialty-card">
+                    <span class="specialty-icon">🎂</span>
+                    <h3>Pâtisseries</h3>
+                    <p>Gâteaux et pâtisseries fines pour vos occasions spéciales</p>
+                </div>
+                <div class="specialty-card">
+                    <span class="specialty-icon">🥖</span>
+                    <h3>Pains Spécialisés</h3>
+                    <p>Pains aux céréales, focaccia, pains sans gluten et options régionales</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>À Propos d'Oh My Bread</h2>
+                <p>Bienvenue à Oh My Bread Lefaguyes, votre boulangerie artisanale de confiance à Saint-André. Depuis des années, nous perpétuons la tradition du pain frais et des viennoiseries de qualité, en utilisant les meilleurs ingrédients pour satisfaire vos papilles.</p>
+                <p>Nos boulangers travaillent avec passion chaque jour pour vous proposer des pains croustillants, des viennoiseries légères et des spécialités réunionnaises authentiques. Venez découvrir l'essence du savoir-faire artisanal dans notre boulangerie à Lefaguyes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Rating Band -->
+    <section class="rating-band">
+        <div class="rating-container">
+            <span class="rating-stars">⭐⭐⭐⭐</span>
+            <span class="rating-score">4.2/5</span>
+            <span class="rating-text">(43 avis Google)</span>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Nous Localiser</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Coordonnées</h3>
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div class="info-text">
+                            <strong>Adresse</strong>
+                            <p>1433 Chem. Lefaguyes<br>97440 Saint-André<br>La Réunion</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <div class="info-text">
+                            <strong>Téléphone</strong>
+                            <p><a href="tel:+262262835007">+262 262 83 50 07</a></p>
+                        </div>
+                    </div>
+                    <h3 style="margin-top: 2rem;">Envoyez-nous un Message</h3>
+                    <form class="contact-form" action="https://formspree.io/f/xpznqwby" method="POST">
+                        <input type="hidden" name="_subject" value="Message depuis lynopi - Oh My Bread Lefaguyes">
+                        <div class="form-group">
+                            <label for="name">Nom</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Envoyer</button>
+                    </form>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps?q=Oh+My+Bread+1433+Chemin+Lefaguyes+Saint-André+97440&output=embed" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Oh My Bread (Lefaguyes). Tous droits réservés.</p>
+            <p>Créé par <a href="https://lynopi.re" target="_blank" rel="noopener">Lynopi</a></p>
+        </div>
+    </footer>
+</body>
+</html>
